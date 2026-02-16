@@ -1,6 +1,6 @@
-# StayWell Booking
+# HealthSync
 
-A modern hospital booking and management system built with React and TypeScript. StayWell Booking provides a comprehensive platform for managing hospital departments, doctors, patient reviews, and appointments.
+A modern hospital booking and management system built with React and TypeScript. HealthSync provides a comprehensive platform for managing hospital departments, doctors, patient reviews, and appointments.
 
 ## Features
 
